@@ -1,0 +1,9 @@
+Package: com.sai2016devil.bbcnewsdiagnostic
+Name: BBC News Diagnostic
+Version: 1.4.0
+Architecture: iphoneos-arm
+Description: Local request diagnostics for the legacy BBC News app; does not repair retired APIs
+Maintainer: Sai_2016DEVIL
+Author: Sai_2016DEVIL
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0)

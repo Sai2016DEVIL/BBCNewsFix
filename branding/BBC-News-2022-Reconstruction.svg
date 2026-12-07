@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="154" viewBox="0 0 512 154" role="img" aria-label="BBC News wordmark reconstruction">
+  <rect width="512" height="154" fill="#ffffff"/>
+  <g fill="#000000">
+    <rect x="2" y="18" width="112" height="112"/>
+    <rect x="120" y="18" width="112" height="112"/>
+    <rect x="238" y="18" width="112" height="112"/>
+  </g>
+  <g fill="#ffffff" font-family="DejaVu Sans, Arial, sans-serif" font-size="72" font-weight="700" text-anchor="middle">
+    <text x="58" y="99">B</text><text x="176" y="99">B</text><text x="294" y="99">C</text>
+  </g>
+  <text x="365" y="105" fill="#000000" font-family="DejaVu Sans, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-3">NEWS</text>
+</svg>

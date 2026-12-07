@@ -1,0 +1,8 @@
+.theos/
+.output/
+packages/**/*.deb
+build/
+site/
+.DS_Store
+__pycache__/
+*.py[cod]
