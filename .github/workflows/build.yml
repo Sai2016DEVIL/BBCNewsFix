@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build:
-    rruns-on: macos-15
+    runs-on: macos-15
     steps:
       - name: Check out source
         uses: actions/checkout@v4
