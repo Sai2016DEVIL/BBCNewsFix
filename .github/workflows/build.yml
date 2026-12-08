@@ -33,15 +33,22 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+
           git clone --depth 1 --recursive https://github.com/theos/theos.git "$HOME/theos"
           git clone --depth 1 https://github.com/theos/sdks.git "$RUNNER_TEMP/theos-sdks"
+
           mkdir -p "$HOME/theos/sdks"
+
+          echo "Available iOS SDKs:"
+          find "$RUNNER_TEMP/theos-sdks" -maxdepth 1 -name '*.sdk' -print
+
           SDK="$RUNNER_TEMP/theos-sdks/iPhoneOS9.3.sdk"
+
           if [ ! -d "$SDK" ]; then
-            echo "iPhoneOS9.3.sdk was not found in the Theos SDK collection." >&2
-            find "$RUNNER_TEMP/theos-sdks" -maxdepth 1 -name '*.sdk' -print >&2
+            echo "ERROR: iPhoneOS9.3.sdk is missing." >&2
             exit 1
           fi
+
           cp -R "$SDK" "$HOME/theos/sdks/"
           echo "THEOS=$HOME/theos" >> "$GITHUB_ENV"
 
